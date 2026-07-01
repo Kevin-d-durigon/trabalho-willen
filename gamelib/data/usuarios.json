@@ -1,0 +1,23 @@
+[
+  {
+    "usuario": "goku",
+    "email": "goku@kakaroto.ssj3",
+    "senha": "2c54275537ed491ff31ace75e696695583bf1fc1",
+    "jogos": []
+  },
+  {
+    "usuario": "naldo",
+    "email": "naldo@usucrack",
+    "senha": "4ab4ef51e88330815eb36341f97d9e06748eda6d",
+    "jogos": [
+      {
+        "id": "cresh_bom_de_coito",
+        "instalado": "1"
+      },
+      {
+        "id": "im-talking-to-yo",
+        "instalado": "0"
+      }
+    ]
+  }
+]

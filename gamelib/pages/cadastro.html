@@ -1,0 +1,85 @@
+<!--TODO-->
+<!--
+    tela de cadastro de usuario
+-->
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>Cadastro</title>
+</head>
+
+<body class="position-relative">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success vh-10">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="../index.html">Game Lib</a>
+            <div class=" row justify-content">
+                <a href="loja.html" class=" bg-success text-light  col-md-4 d-none d-md-inline">
+                    <button type="button" class=" btn bg-success text-light">Loja</button>
+                </a>
+                <a href="login.html" class=" bg-success text-light  col-md-3 d-none d-md-inline">
+                    <button type="button" class=" btn bg-success text-light">Entrar</button>
+                </a>
+            </div>
+        </div>
+    </nav>
+    <div class="end-0 top-0 position-absolute d-md-none .d-lg-block justify-content-end col-3"
+        id="navbarToggleExternalContent3" style="margin: 1.5vh 1vw; z-index: 9999;">
+        <button class="w-100 btn btn-toggle align-items-center rounded p-0" data-bs-toggle="collapse"
+            data-bs-target="#home-collapse" aria-expanded="true">
+            <i class="fas fa-bars fa-2x color-white"></i>
+        </button>
+        <div class="collapse hide" id="home-collapse">
+            <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small list-group list-group-flush">
+                <li style="background-color: rgb(58, 55, 55);"><a href="loja.html"
+                        class="link-light m-2 list-group-item-action" style="text-decoration: none">Loja</a></li>
+                <li style="background-color: rgb(46, 43, 43);"><a href="login.html"
+                        class="link-light m-2 rounded list-group-item-action" style="text-decoration: none">Entrar</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="container mt-5"  style="min-height:85vh;">
+        <div>
+            <div class="container p-0 w-100 col-12 justify-content-center d-flex overflow-auto"  style="min-height:80vh;">
+                <form class="p-3 col-lg-5 col-md-8 col-sm-12 align-self-center" id="formularioCadastro"
+                    style="background-color: rgba(0, 0, 0, 0.274); border: solid 2px rgb(42, 163, 42); border-radius: 15px;">
+                    <h2 style="text-align: center;">Cadastre-se</h2>
+                    <div class="form-group row mb-2">
+                        <div class="form-group">
+                            <label for="inputUsuario">Usuario</label>
+                            <input type="text" class="form-control" id="inputUsuario" aria-describedby="emailHelp"
+                                placeholder="Seu usuario" required name="usuario">
+                        </div>
+                        <div class="form-group mt-3">
+                            <label for="inputEmail">Email</label>
+                            <input type="email" class="form-control" id="inputEmail" aria-describedby="emailHelp"
+                                placeholder="Seu email" required name="email">
+                        </div>
+                        <div class="form-group mt-3">
+                            <label for="inputSenha">Senha</label>
+                            <input type="password" required name="senha" class="form-control" id="inputSenha" placeholder="Sua senha">
+                        </div>
+                        <div class="form-group mt-3">
+                            <label for="inputConfSenha">Confirmar senha</label>
+                            <input type="password" required name="confirmaSenha" class="form-control" id="inputConfSenha" placeholder="Digite sua senha novamente">
+                        </div>
+                        <div class="form-check mt-3">
+                            <input type="checkbox" name="aceitaAds" class="form-check-input ms-1 me-3" id="aceitaAds">
+                            <label class="form-check-label" for="aceitaAds">Aceito receber propagandas</label>
+                        </div>
+                        <button type="submit" id="btnCadastro" class="btn btn-primary mt-5 w-auto ms-auto me-auto">Cadastrar</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="../js/cadastrar.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

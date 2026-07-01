@@ -1,0 +1,16 @@
+//abra o terminal e execute:
+npm init -y
+
+//instale o express se ele não existir, ele facilita criar 
+//servidores e rotas HTTP.
+npm install express
+
+//instale o cors se ele não existir, ele é uma política de segurança 
+//do browser que bloqueia requisições entre origens diferentes.
+npm install cors
+
+//para iniciar o servidor
+node servidor.js
+
+//para encerrar o servidor
+npx kill-port 3000
